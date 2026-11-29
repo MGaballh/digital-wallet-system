@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Environment Variables and Secrets ###
+.env
+.env.*
+!.env.example
+
+### Kubernetes Secrets ###
+k8s/postgres/secret.yaml
